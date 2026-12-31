@@ -57,113 +57,135 @@
       <div class="nine columns">
 <!-- END HEADER -->
   
-    <!-- 2026-11-14 -->
-    <a name="2026-11-14"></a>
-    <h2>AI in My Corner<br><span class="date">2026-11-14</span></h2>
+    <!-- 2026-12-30 -->
+    <a name="2026-12-30"></a>
+    <h2>The Inspiration Chain Reaction<br><span class="date">2026-12-30</span></h2>
 
-    <p>
-      This is the first post I've written for this blog in five years, thanks to AI.
-    </p>
+    <p>Often when building software I'll hit a chain of inspiration. One idea, once implemented, opens up opportunities for several more ideas. The pace of development accelerates and the chain reaction unfolds. By the end of it I've spent hours... or days... almost unable to think about anything else until the chain is exhausted. The push to implement the next few things is, for lack of a better term, addictive. I find myself drawn back to the keyboard to keep implementing until my vision is realized and I've hit a point where the next steps are not as crystal clear.</p>
 
-    <p>
-      That's a weird sentence to write. To be clear, the words in this blog post are not written by AI.
-      I've been using and thinking about AI and all its broad impacts for a while now. A lot has changed
-      in the past couple of years but my writing remains my own.
-    </p>
+    <p>I recently enjoyed such a chain reaction of inspiration for one of my cherished personal projects, <a href="https://eclipsetracks.org" target="_new">EclipseTracks.org</a>, a web app for visualizing solar eclipses on a 3D globe with <a href="https://cesium.com/platform/cesiumjs/" target="_new">CesiumJS</a>. Within a week's time this web app leapt forward by orders of magnitude in capability.</p>
 
-    <p>
-      I started this blog a dozen years ago during a flurry of personal creativity. Within the span
-      of about a year I also launched <a href="https://nuclides.org">nuclides.org</a> and
-      <a href="https://eclipsetracks.org">eclipsetracks.org</a>. The venerable
-      <a href="https://familygiftregistry.net">familygiftregistry.net</a>, already in its ninth year back
-      then and serving a bit over a thousand users at that time, continued its steady pace of iterative
-      development.
-    </p>
+    <h3>Level 0 - Setting up for success</h3>
+    
+    <p>It began with an update to the fundamentals. I first built this project twelve years ago when the landscape for build tooling and component libraries looked very different. Having spent a good long time building React apps and wanting something more lightweight for this go-round I settled on <a href="https://svelte.dev/" target="_new">Svelte</a> and <a href="https://vite.dev/">Vite</a>.</p>
 
-    <p>
-      Over time available energy to keep old projects fresh waned, as these things tend to do. I love long
-      term projects but these were becoming long term projects, and going it solo is tough. The internet
-      evolves around them like water changing for a fish. Obsolescence and vulnerability creep in at a 
-      steadily accelerating pace. Time makes bit rot and time is easier to accrue with each passing day.
-      It piled up while life's other demands on available time ramped up too. It all comes from the same stuff.
-      We're all riding the unpredictable history-spanning wave that is human technology and civilization.
-    </p>
+    <p>Agentic coding was the MVP here. As always the quality of the result is directly proportional to the clarity of the inputs. The prompts here were easy to clarify and the result easy to verify: the exact same site with the exact same presentation and functionality but built on this newer stack to set the stage for fast iteration on the UI.</p>
+    
+    <p>None of this initial modernization was yet part of the chain reaction (hence "Level 0"). To be honest I didn't see the chain reaction coming, which is typical. These inspiration flurries have always snowballed from seeing how an idea works in practice and I had yet to actually change up the app's presentation or functionality; just port it to a modern stack. First I had to spend some time cultivating that inspiration in one of my all-time favorite low-tech mediums: a good sketchbook.</p>
 
-    <p>
-      Then a couple of years ago or so what we would call AI today started popping up in the workplace.
-      I've got a lot of big thoughts (mostly questions) about how this AI thing will continue to evolve.
-      But this post isn't about mass unemployment, deepfakes, existential threats, etc. This is about
-      the small stuff. My little corner of the internet that I would keep up for the long haul. Not the
-      first little corner I made by any stretch, but the first that needed to last. And after 21 years
-      my corner had begun to wither a bit. Everything still worked of course, but there were cracks all
-      over the foundation.
-    </p>
+    <figure>
+      <img src="img/2026-12-30-eclipsetracks-design-sketch.jpg" alt="Concept sketches for new EclipseTracks.org UI" />
+      <figcaption>A major chunk of my sketches for new UI concepts for <a href="https://eclipsetracks.org" target="_new">EclipseTracks.org</a>. Pencil and paper is still unbeatable sometimes.</figcaption>
+    </figure>
 
-    <blockquote style="font-size: 90%; text-align: right; width: 60%; margin-left: 35%;">
-      <i>
-        This is the aside to note that literally all software everywhere has cracks in the foundation
-        so I let's not be too melodramatic...
-      </i>
-    </blockquote>
+    <p>This was the result of some time deep in thought on a flight to see family for Thanksgiving. I've long found some of my best inspiration while traveling. A change of scenery does wonders, and I've always felt a sense of privilege and luxury getting to noodle on creations while sitting in a chair in the sky.</p>
 
-    <p>
-      At any rate, generative AI coding steadily and quickly became a new standard coding practice in my
-      professional world. As a programmer with over a quarter of a century of experience one of the tightest
-      bottlenecks I deal with is implementation. I have no shortage of ideas and often I can quickly reason
-      about the specifics of a pretty good solution to tackle all sorts of problems. That's the fun of it,
-      after all, solving puzzles. The syntax, though... that's what eats the time. Because it's computers.
-      Everything is exact and unavoidably complex. Sometimes implementation is fun (that is, the typing of 
-      every line) but especially when there's just so much it's usually a grind.
-    </p>
+    <p style="text-align: center">***</p>
 
-    <p>
-      But the AI doesn't care. It's great at the grind. It's good to bounce ideas with and poke holes but
-      when I'm opinionated and confident in my awareness of my project I can make it realize my vision so
-      much faster than I could type it out myself. And boy does that ever drive some inspiration.
-    </p>
+    <p>Originally the app presented a single detailed eclipse event on the interactive globe with a listing of other eclipse events in a left-hand column, by date, with some expand/collapse by decade for space economy.</p>
 
-    <p>
-      So I finally found the time and energy to bring generative AI to my personal projects. My little
-      corner of the internet, now old enough to drink in the United States and with a decent patina, is
-      now ready to shine again.
-    </p>
+    <figure>
+      <img src="img/2026-12-30-eclispetracks-original-ui.jpg" alt="Screenshot of the UI for EclipseTracks.org, 2015-2026" />
+      <figcaption>The UI for <a href="https://eclipsetracks.org" target="_new">EclipseTracks.org</a>, 2015-2026</figcaption>
+    </figure>
 
-    <p>In just a few weeks' time:</p>
+    <h3>Level 1 - Some quick wins</h3>
+
+    <p>The last bit of setup yet to do was to pick up a Svelte component library for all the buttons and form elements I knew were coming. I found a nice themable one called <a href="https://www.skeleton.dev/" target="_new">Skeleton</a> for the basics. The most fun part here was building a nice slightly-desaturated color theme to help convey the sleek modern utility of the app that I was going for. Paired with <a href="https://tailwindcss.com/" target="_new">Tailwind</a> the project was now ready for big changes.</p>
+
+    <p>To kick off the new EclipseTracks UI in earnest I kept it familiar (for me) by reaching for my old pal <a href="https://d3js.org/" target="_new">d3</a> (by way of the <a href="https://www.npmjs.com/package/world-atlas" target="_new">world-atlas</a> and <a href="https://www.npmjs.com/package/topojson-client">topojson-client</a> packages from the d3 family) to generate large thumbnails on the fly for events depicting the central track over a simplified two-tone equirectangular map with some custom zooms for optimal central track framing. Primarily polar events could be improved with a polar projection instead along with a little pole marker to make it clear which one. This came together delightfully fast, hastened by the up-front work I did on the theme colors. Set yourself up for success!</p>
+
+    <figure>
+      <div>
+        <img src="img/2026-12-30-eclipsetracks-thumbnail-1.jpg" alt="Example of an SVG thumbnail for a total eclipse event with a non-zoomed equirectangular projection" />
+        <br><br>
+        <img src="img/2026-12-30-eclipsetracks-thumbnail-2.jpg" alt="Example of an SVG thumbnail for a hybrid eclipse event with a zoomed equirectangular projection" />
+        <br><br>
+        <img src="img/2026-12-30-eclipsetracks-thumbnail-3.jpg" alt="Example of an SVG thumbnail for an annular eclipse event with a zoomed polar projection" />
+      </div>
+      <figcaption>Examples of SVGs created for each event using two-tone zoomed equirectangular or polar map projections</figcaption>
+    </figure>
+
+    <p>The type icons as little cantons were a fun thing to design as some super-basic SVG to minimally represent the eclipse type with the same primary theme color. This was not in the design sketch, but just made sense to do as a practical way to also communicate type information. And with this the first hints of the chain reaction appear. A clean graphical representation of each primary "page" for the app is now in hand; more ideas on how to use it begin to percolate.</p>
+
+    <h3>Level 10 - Reaching bigger meets friction</h3>
+
+    <p>The biggest departure in my new design sketch was to support two different modes: a "single-event" view like we currently have but also a "multi-event" view where there is no time/date component for the globe and all tracks that match the current filter criteria are shown simultaneously. Also, tracks must be clickable on the globe to be able to jump into the "single-event" view to see the animated shadow. This was my own user story: center the globe on a location of interest and fiddle with the knobs to see what eclipses come anywhere close.</p>
+
+    <p>At this point there are still only hints of a chain reaction of inspiration. This is merely the next thing from the design sketch; an idea I can picture fully formed at least in terms of the on-globe behavior with varying degrees of definition around how the filters might look. The double-handled slider for year range is one of the more fully formed pieces, but that's going to demand some fast real-time on-globe reactiveness to pull off well. And I'm only <i>pretty sure</i> it can be done...</p>
+
+    <figure>
+      <img src="img/2026-12-30-eclipsetracks-multi-prototype.jpg" alt="Screenshot of the prototype EclipseTracks.org UI for multi-event browsing" />
+      <figcaption>Initial working prototype of the "multi-event" view. Functional but way too slow... at first.</figcaption>
+    </figure>
+
+    <p>...And of course the first working prototype is <i>unacceptably</i> laggy. Frankly it's garbage. The other ideas starting to take shape must wait. But this will ultimately be part of the payoff. Getting the performance I want out of this first new big feature means learning the limitations and capabilities of the system in which it is built. This is the way to establish the proper pattern capable of sustaining the desired chain reaction.</p>
+
+    <p>Time to feel out the system, in this case Cesium's object rendering capabilities:</p>
 
     <ul>
-      <li><b><a href="https://familygiftregistry.net"><img src="img/icon_fgr.png" width="16" height="16"> FamilyGiftRegistry.net</a></b> &middot; major critical dependency updates, maxed out email scores, security fixes, and expanded admin tooling</li>
-      <li><b><a href="https://nuclides.org"><img src="img/icon_nuclides.png" width="16" height="16"> Nuclides.org</a></b> &middot; major dependency updates, new content, and interactivity improvements</li>
-      <li><b><a href="https://eclipsetracks.org"><img src="img/icon_eclipsetracks.png" width="16" height="16"> EclipseTracks.org</a></b> &middot; major dependency updates, performance upgrades, and accurate umbral shadows</li>
-      <li><b><a href="https://frencil.com"><img src="favicon.png" width="16" height="16"> Frencil.com</a></b> &middot; restoration of broken external link content and added a dark mode toggle for fun (and for my eyeballs)</li>
+      <li>Initial prototype: render each track at constant height to simplify data and drawing.</li>
+      <li>Very visible problem: tracks that cross mountain ranges either see mountains clip through or visibly hover over lower elevation when "lifted" to avoid mountain clipping. Try to render each track as a single Cesium entity "draped" on the surface.</li>
+      <li>Clamping to surface is a must but with topology on the draping over terrain makes for terrible performance at scale. Do we really need terrain in multi-event mode? It's an absolute must in single-event mode since many user stories revolve around arbitrary zoom and angle for locations of interest. Multi-event mode is different enough though... the user stories here revolve more about wider views where terrain is not necessary.</li>
+      <li>Do the trade-off: use a flat globe in multi-event mode. This means managing a full globe transition when switching between modes. Apply a soft-edge black disc over the globe (however it appears in the view) to obscure the hard cut and redraw for a smoother visual transition.</li>
+      <li>Filter-based reactive rendering and mouse highlight are still slower than desired. Look more closely at other drawing mechanisms in Cesium, learn about primitives. Entities are built on primitives but the latter can be defined directly. More direct control for when to draw is required (we want that anyway), and primitives can only cheaply change things like color, not shape (also aligns with our needs).</li>
+      <li>Render as primitives. One primitive per file doesn't scale to 150 years of eclipses (211 events). And the public (NASA) data source has up to 5,000 years' worth of events at the ready.</li>
+      <li>Chunk the events into centuries in dedicated files. Now compress:
+        <ul>
+          <li>Reduce shape resolution by dropping points that move the outline by less than 0.05°; average point count per event reduced 80%</li>
+          <li>Round coordinates to nearest 0.01°</li>
+          <li>Store each point as a difference from the previous point instead of full latitude/longitude values</li>
+          <li>Convert each century file to a custom binary format at creation with a simple decoder on the client side to rebuild values to hand off to Cesium as <tt>PolygonGeometry</tt> primitives</li>
+        </ul>
+      </li>
+      <li>Build the per-century primitives once. Filtering flips a <i>hidden</i> flag on each track and highlighting changes its color, so nothing is rebuilt.</li>
     </ul>
 
-    <p>
-      This really clears a massive chunk of the tech debt plate across a lot of web space (for one person).
-      I've got plenty of modernization left to do in places but I've found myself very quickly back in a
-      position where I can dream up new features again. I can dive into issues I filed on my own repos years
-      ago with fresh eyes and new capabilities. It's pretty inspiring.
-    </p>
+    <p>The end result is snappy. Fiddle with the year slider and watch tracks appear and disappear. Float your mouse over the globe and watch each track light up by darkening and taking on a crisp theme outline. Now we're getting somewhere. The slick on-globe interactivity for track selection knocks loose some other ideas. The all-too-familiar excited frustration of having more clear ideas than time to implement them begins to make clear how the chain reaction is gaining momentum.</p>
 
-    <p>
-      So AI helped breathe new life into my little corner of the internet. That definitely affects more people
-      than just me as (other than this blog) these projects are used and enjoyed by people I'll never meet.
-      <a href="https://familygiftregistry.net">Family Gift Registry</a> especially... that's used by thousands
-      of people quite regularly so I definitely have to keep that thing going.
-    </p>
+    <h3>Level 1,000 - A second big leap</h3>
 
-    <p>
-      To me the best parts of the internet have always been smaller places that are wholesome and unique. I
-      like to think the projects I run are such places. At the macro scale AI is accelerating and destabilizing
-      lots of stuff. I continue to watch with scrutiny, knowing we're all powerless to get off this ride, wherever
-      it's going. So, for the duration, I've got my corner of the internet where AI has been helping out lately.
-      And things have never been better.
-    </p>
+    <p>The fundamentals of the layout—separate modes for multi and single-event views to navigate the whole data set by breadth vs. depth—were proven out. So began a flurry of fast iteration to tighten up each experience and the hand-off between each.</p>
+
+    <p>But next up is the bigger brass ring: <b>penumbra</b>. The umbra traces the narrow central track; the penumbra is the far wider region on either side where the Sun is only partly covered. Penumbra in reality is effectively a radial gradient of intensity centered on the central shadow and moves over the surface of the Earth in the same way. Can it be smoothly animated? Sure would look cool if it could...</p>
+
+    <p>Recalling our gained knowledge and assets around <tt>PolygonGeometry</tt> compression and Cesium primitive management we now have the pattern to extend, pending some fresh creativity. For the best user experience I decided on precalculating penumbral bands at every 5% of coverage, showing 5%, 10%, or 20% steps depending on the zoom level. Initial rendering was slower than expected considering how well the multi-track rendering worked out. Comparing the two revealed why: the penumbra was still using entities. A switch to primitives fixed the performance and was an opportunity to instruct my agent to adhere closely to our proven patterns for best performance. Building on primitives allowed for fast rendering of each band with a custom alpha level, creating a lovely and fairly accurate radial gradient that animates smoothly.</p>
+    
+    <figure>
+      <img src="img/2026-12-30-eclipsetracks-penumbra.jpg" alt="Screenshot of the prototype EclipseTracks.org UI for animated penumbral shadows" />
+      <figcaption>Working animated penumbral shadows! Also several UI improvements starting to appear like replacing stock Cesium UI with my own designs and a new site banner.</figcaption>
+    </figure>
+
+    <p>Around now is when the chain reaction is really beginning to sizzle. The successful penumbra work puts more pressure back on the UI and navigation side of things. Ideas compete for attention while I play mental time-tetris linearizing the build process to most efficiently rip through them all.</p>
+
+    <h3>Level 1,000,000 - Supercritical</h3>
+
+    <p>These are the times I most love about the field of software development. The crazy accelerated pace of this development flurry was absolutely done by way of agentic coding. But the chain of inspiration and seemingly endless fountain of clear consistent ideas with knowledge of how to implement them... that's nothing new. This go-round actually reminded me of building VEX for the <a href="https://ciclops.org/" target="_new">Cassini Imaging Team</a> way back in 2005: a Photoshop-style interface built over <a href="https://en.wikipedia.org/wiki/IDL_(programming_language)" target="_new">IDL</a> with wacky period-appropriate stuff like a custom-built Flash embed for curve editing. I remember sitting at the office still tapping away at that thing at 2 in the morning because I could. not. stop. building.</p>
+
+    <p>At any rate, I'm thrilled that I can still find such inspiration in projects, though not surprised. Just as agentic coding reduces the barrier to anyone getting into software engineering so does it reduce the barrier for seasoned software engineers like myself to realize visions.</p>
+
+    <p>And so the rest fell into place. In a mad dash over the next few days the primary drive of my entire being seemed to be the continued effort of getting ideas out of my brain and into the working app. These included interactivity with crisp tooltips sporting those same minimalist event graphics, interactive highlight of all assets in single-event mode, restyling all remaining stock Cesium UI with theme-appropriate redesigns, stripping away or condensing unneeded UI, optimizing for mobile viewports, a second double-handled slider (with linked on-globe controls) to manipulate the animation time range for easier scrubbing, and so on.</p>
+
+    <p style="text-align: center">***</p>
+
+    <p>Eventually the flood of ideas slowed to a steadier stream not quite so demanding of attention. <b>Most importantly: everything shipped.</b> Because it's not done until it's shipped.</p>
+
+    <figure>
+      <img src="img/2026-12-30-eclipsetracks-final.jpg" alt="Screenshot of the completely reworked EclipseTracks.org UI" />
+      <figcaption>How it all looked when the chain reaction finally died down, and what's live today. More features and iteration are inevitable at a more measured pace.</figcaption>
+    </figure>
+
+    <p>There are plenty more ideas that I'm now working on with less fervor, such as expanding the data set (we'll see what UI pressure is created by scaling up to all 5,000 years of events) and supporting partial solar eclipses. I look forward to these and others but I no longer feel the uncanny draw to work the project that only the chain reaction can provide.</p>
+
+    <p>I feel fortunate to be able to find my way to these chain reactions of inspiration often. They're legit fun and remind me how much building software can feel like wizardry.</p>
+
+    <p>This is also why, every time I've been in a position of software leadership, I've always tried to align areas of work with genuine areas of interest among developers. Interest is a good foundation for inspiration. While I certainly want to see everyone succeed in what they're doing for whatever work-related goals we have, at the end of the day we're still humans who deserve to enjoy what we do. Every engineer, no matter how junior or senior, deserves to fortify their love of the craft by experiencing the inspiration chain reaction once in a while.</p>  
 
     <div class="subtitle">
       --<br>
       <br>
       Christoph Clark<br>
-      2026-11-14
+      2026-12-30
     </div>
 
     <br><hr><br>
